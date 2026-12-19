@@ -2,7 +2,7 @@
 
 Landing page responsive diseñada para un restaurante ficticio, enfocada en la conversión directa de clientes: carta digital interactiva, carrito de pedidos con `localStorage` y sistema de reservas validado, ambos integrados directamente con WhatsApp.
 
-> **Demo en vivo:** `https://lucia-phpjs.github.io/restaurante-landing/` 
+> **Demo en vivo:** [https://lucia-phpjs.github.io/Restaurante-Landing/](https://lucia-phpjs.github.io/Restaurante-Landing/)
 
 ## Características principales
 
