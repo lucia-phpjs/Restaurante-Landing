@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fuego y Oliva | Restaurante</title>
+
+  <meta name="description" content="Restaurante Fuego y Oliva. Descubrí nuestro menú, horarios, ubicación, realizá tu reserva o hacé tu pedido por WhatsApp.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <a href="#inicio">Fuego y Oliva</a>
+    </div>
+
+    <nav class="navegacion">
+      <a href="#inicio">Inicio</a>
+      <a href="#quienes-somos">Nosotros</a>
+      <a href="#menu">Menú</a>
+      <a href="#reservas">Reservas</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a
+        class="whatsapp"
+        href="https://wa.me/549XXXXXXXXXX"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+    <section id="inicio" class="portadita" style="background-image: url('img/portada.avif');">
+      <div class="portadita-contenido">
+        <p class="eyebrow">RESTAURANTE</p>
+        <h1>Fuego y Oliva</h1>
+        <p>Cocina de autor, horno de leña y vinos seleccionados en el corazón de la ciudad.</p>
+
+        <div class="portadita-botones">
+          <a href="#menu" class="boton">Ver menú</a>
+          <a href="#reservas" class="boton boton-secundario">Reservar mesa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         QUIÉNES SOMOS
+    ========================== -->
+    <section id="quienes-somos" class="quienes-somos">
+      <div class="quienes-somos-imagen">
+        <img
+          src="https://images.unsplash.com/photo-1526234362653-3b75a0c07438?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          alt="Interior del restaurante Fuego y Oliva"
+        >
+      </div>
+
+      <div class="quienes-somos-info">
+        <p class="eyebrow">SOBRE NOSOTROS</p>
+        <h2>Un lugar para disfrutar</h2>
+        <p>
+          En Fuego y Oliva combinamos ingredientes frescos de estación con técnicas
+          tradicionales de cocción a la leña para crear platos con identidad propia.
+        </p>
+        <p>
+          Te esperamos en un ambiente cálido, ideal tanto para cenas en pareja como
+          para compartir con amigos o en familia.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================
+         RESERVAS
+    ========================== -->
+    <section id="reservas" class="reserva">
+      <div class="reserva-info">
+        <p class="eyebrow">RESERVAS</p>
+        <h2>Hacé tu reserva</h2>
+        <p>Elegí el día y horario en el que querés visitarnos.</p>
+
+        <div class="horarios">
+          <h3>Horario de atención</h3>
+          <p>Mediodía: 12:00 a 14:00</p>
+          <p>Noche: 20:00 a 22:00</p>
+          <p>Lunes cerrado</p>
+        </div>
+      </div>
+
+      <div class="reserva-formulario">
+        <form id="form-reserva">
+          <div class="campo">
+            <label for="fecha">Día</label>
+            <input type="date" id="fecha" name="fecha" required>
+          </div>
+
+          <div class="campo">
+            <label for="hora">Horario</label>
+            <select id="hora" name="hora" required>
+              <option value="">Elegí un horario</option>
+              <option value="12:00">12:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="20:00">20:00</option>
+              <option value="21:00">21:00</option>
+              <option value="22:00">22:00</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="personas">Personas</label>
+            <select id="personas" name="personas" required>
+              <option value="">Cantidad</option>
+              <option value="1">1 persona</option>
+              <option value="2">2 personas</option>
+              <option value="3">3 personas</option>
+              <option value="4">4 personas</option>
+              <option value="5">5 personas</option>
+              <option value="6">6 personas</option>
+            </select>
+          </div>
+
+          <button type="submit" class="boton">Reservar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- =========================
+         UBICACIÓN
+    ========================== -->
+    <section id="ubicacion" class="como-llegar">
+      <div class="ubicacion-info">
+        <p class="eyebrow">UBICACIÓN</p>
+        <h2>¿Cómo llegar?</h2>
+        <p>Dirección del restaurante</p>
+        <p>Ciudad, provincia</p>
+      </div>
+
+      <div class="mapa">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=..."
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación del restaurante Fuego y Oliva"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- =========================
+         MENÚ DIGITAL
+    ========================== -->
+    <section id="menu" class="menu-digital">
+      <div class="menu-header">
+        <p class="eyebrow">NUESTRA CARTA</p>
+        <h2>Menú</h2>
+        <p>Descubrí nuestros platos y armá tu pedido para retiro o envío.</p>
+      </div>
+
+      <!-- CATEGORÍAS -->
+      <nav class="menu-categorias" aria-label="Categorías del menú">
+        <button type="button" class="categoria activa" data-categoria="todos">Todo</button>
+        <button type="button" class="categoria" data-categoria="promos">Promos</button>
+        <button type="button" class="categoria" data-categoria="entradas">Entradas</button>
+        <button type="button" class="categoria" data-categoria="platos">Platos</button>
+        <button type="button" class="categoria" data-categoria="postres">Postres</button>
+        <button type="button" class="categoria" data-categoria="bebidas">Bebidas</button>
+      </nav>
+
+      <!-- PLATOS -->
+      <div class="menu-platos">
+
+        <!-- PIZZA -->
+        <article class="plato-comida" data-categoria="platos">
+          <div class="plato-imagen">
+            <img src="img/pizza-1.avif" alt="Pizza" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Pizza</h3>
+              <span class="precio">$12.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Ingredientes:</strong> Tomate y mozzarella.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Pizza" data-precio="12000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- PIZZA PEPPERONI Y JAMÓN -->
+        <article class="plato-comida" data-categoria="platos">
+          <div class="plato-imagen">
+          <img src="img/pizza-2.avif" alt="Pizza Pepperoni y Jamón" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Pizza Pepperoni y Jamón</h3>
+              <span class="precio">$14.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Ingredientes:</strong> Tomate, mozzarella, pepperoni, jamón, orégano y aceite de oliva.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Pizza Pepperoni y Jamón" data-precio="14000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- PIZZA LOCURA -->
+        <article class="plato-comida" data-categoria="platos">
+          <div class="plato-imagen">
+            <img src="img/pizza-3.avif" alt="Pizza Locura" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Pizza Locura</h3>
+              <span class="precio">$21.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Ingredientes:</strong> Pollo, barbacoa, cebolla morada, mozzarella, piña y albahaca.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Pizza Locura" data-precio="21000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- HAMBURGUESA -->
+        <article class="plato-comida" data-categoria="platos">
+          <div class="plato-imagen">
+            <img src="img/hamburguesa.avif" alt="Hamburguesa de Res" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Hamburguesa de Res</h3>
+              <span class="precio">$12.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Ingredientes:</strong> Carne de res, pan de brioche, lechuga, tomate, cebolla, queso cheddar y salsa especial.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Hamburguesa de Res" data-precio="12000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- PROMO -->
+        <article class="plato-comida" data-categoria="promos">
+          <div class="plato-imagen">
+            <img src="img/promo.avif" alt="Promoción dos pizzas" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Noche de Pizzas (x2)</h3>
+              <span class="precio">$21.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Incluye:</strong> Dos pizzas a elección + dos pintas artesanales o bebida sin alcohol.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Noche de Pizzas (x2)" data-precio="21000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- ENTRADA -->
+        <article class="plato-comida" data-categoria="entradas">
+          <div class="plato-imagen">
+            <img src="img/bruschetas.avif" alt="Bruschettas de la Casa" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Bruschettas de la Casa</h3>
+              <span class="precio">$6.500</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Ingredientes:</strong> Pan de masa madre tostado, tomates confitados, mozzarella fresca y albahaca.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Bruschettas de la Casa" data-precio="6500">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- POSTRE -->
+        <article class="plato-comida" data-categoria="postres">
+          <div class="plato-imagen">
+           <img src="img/tiramisu.avif" alt="Tiramisú Clásico" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Tiramisú Clásico</h3>
+              <span class="precio">$5.800</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Ingredientes:</strong> Bizcochos embebidos en espresso, crema de mascarpone y cacao amargo.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Tiramisú Clásico" data-precio="5800">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- BEBIDA: VINO -->
+        <article class="plato-comida" data-categoria="bebidas">
+          <div class="plato-imagen">
+           <img src="img/vino.avif" alt="Copa de vino Malbec" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Copa de Malbec Reserva</h3>
+              <span class="precio">$4.900</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Notas:</strong> Frutos rojos maduros, roble suave y final persistente.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Copa de Malbec Reserva" data-precio="4900">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- BEBIDA: CERVEZA -->
+        <article class="plato-comida" data-categoria="bebidas">
+          <div class="plato-imagen">
+              <img src="img/cerveza.avif" alt="Pinta de Cerveza artesanal" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Pinta de Cerveza artesanal</h3>
+              <span class="precio">$4.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Tipos posibles:</strong> Cerveza rubia, IPA, Stout o Amber Ale. Preguntá por la variedad del día.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Pinta de Cerveza artesanal" data-precio="4000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+        <!-- BEBIDA: SIN ALCOHOL -->
+        <article class="plato-comida" data-categoria="bebidas">
+          <div class="plato-imagen">
+            <img src="img/limonada.avif" alt="Bebidas sin alcohol" loading="lazy">
+          </div>
+          <div class="plato-info">
+            <div class="plato-titulo">
+              <h3>Bebidas sin alcohol</h3>
+              <span class="precio">$3.000</span>
+            </div>
+            <p class="ingredientes">
+              <strong>Tipos posibles:</strong> Limonada, té helado, gaseosas y jugos naturales. Preguntá por la variedad del día.
+            </p>
+            <button type="button" class="btn-agregar" data-nombre="Bebidas sin alcohol" data-precio="3000">
+              <i class="fa-solid fa-plus"></i> Agregar
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="contacto">
+    <div class="footer-info">
+      <h2>Fuego y Oliva</h2>
+      <p>Cocina de autor, horno de leña y vinos seleccionados.</p>
+    </div>
+
+    <div class="footer-contacto">
+      <p>Dirección del restaurante</p>
+      <p>Teléfono: +54 9 XX XXXX XXXX</p>
+      <a href="mailto:correo@restaurante.com">correo@restaurante.com</a>
+    </div>
+
+    <div class="footer-redes">
+      <a
+        href="https://wa.me/549XXXXXXXXXX"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+
+    <div class="footer-copy">
+      <p>© 2026 Fuego y Oliva. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DEL CARRITO -->
+  <button type="button" id="btn-abrir-carrito" class="carrito-flotante" aria-label="Abrir carrito de pedidos">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="carrito-contador" class="carrito-contador">0</span>
+  </button>
+
+  <!-- OVERLAY Y PANEL LATERAL DEL CARRITO -->
+  <div id="carrito-overlay" class="carrito-overlay"></div>
+
+  <aside id="carrito-panel" class="carrito-panel" aria-hidden="true">
+    <div class="carrito-header">
+      <h3>Tu pedido</h3>
+      <button type="button" id="btn-cerrar-carrito" class="carrito-cerrar" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div id="carrito-items" class="carrito-items">
+      <p class="carrito-vacio">Todavía no agregaste platos.</p>
+    </div>
+
+    <div class="carrito-footer">
+      <div class="carrito-entrega">
+        <label for="tipo-entrega">Modalidad</label>
+        <select id="tipo-entrega">
+          <option value="retiro">Retiro en el local</option>
+          <option value="envio">Envío a domicilio</option>
+        </select>
+      </div>
+
+      <div id="campo-direccion" class="carrito-entrega" style="display: none;">
+        <label for="direccion-envio">Dirección de envío</label>
+        <input type="text" id="direccion-envio" maxlength="150" placeholder="Calle, altura y referencias">
+      </div>
+
+      <div class="carrito-total">
+        <span>Total:</span>
+        <strong id="carrito-total-precio">$0</strong>
+      </div>
+
+      <button type="button" id="btn-enviar-pedido" class="boton carrito-btn-wssp">
+        <i class="fa-brands fa-whatsapp"></i> Enviar pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+</body>
+
+</html>
